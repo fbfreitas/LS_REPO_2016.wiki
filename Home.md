@@ -13,9 +13,9 @@
 1. Add two classes to LS and one to MPD
 1. List all classes in `application/json`
 1. List all courses, for each one of the following formats:
-  * `text/plain` - output directly to the console.
-  * `text/html` - output to a file and viewed with a browser
-  * `application/json` - output to a file.
+* `text/plain` - output directly to the console.
+* `text/html` - output to a file and viewed with a browser
+* `application/json` - output to a file.
 1. Create the programme LEIC with 6 semesters 
 1. Add LS course to LEIC programme as mandatory and MPD as optional
 1. Try to add PG course to LEIC programme
@@ -23,7 +23,7 @@
 1. Show the detailed information about the LEIC programme in `application/json`
 1. Create five students
 1. List all students in `application/json`
-1. Add the five students to LS and two to MPD
+1. Add the five students to LS
 1. List all students of LS order by increasing student number.
 1. List all students using the `text/html` format and paging parameters top=2 and skip=1
 1. List all students using the `text/html` format using a page of length 2, going through all the pages
